@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.title{
+    margin: 30px;
+    text-align: center;
+    font-size: 50px;
+}
+.title span{
+    color: orange;
+}
+.recipes{
+    text-align: center;
+    
+}
+.recipes a{
+    font-size: 40px;
+    margin: 30px;
+    display: block;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+
+.recipes a:hover{
+    color: orange;
+}
